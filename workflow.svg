@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <!-- Phase box gradient -->
+    <linearGradient id="phase1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#4f46e5;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="phase2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="phase3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#db2777;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="phase4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0d9488;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="phase5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="aiCheck" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.15"/>
+    </filter>
+    <filter id="shadowDeep" x="-5%" y="-5%" width="115%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-opacity="0.2"/>
+    </filter>
+    <marker id="arrowDown" markerWidth="12" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L12,4 L0,8 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="720" fill="#f8fafc" rx="12"/>
+
+  <!-- Title -->
+  <text x="450" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">保险资料处理 Pipeline 工作流</text>
+  <text x="450" y="58" text-anchor="middle" font-size="12" fill="#64748b">5-Stage Automated Pipeline — 99.3% Accuracy</text>
+
+  <!-- Phase 1 -->
+  <rect x="50" y="80" width="240" height="90" rx="10" fill="url(#phase1)" filter="url(#shadow)"/>
+  <text x="170" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Phase 1</text>
+  <text x="170" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#e0e7ff">格式标准化</text>
+  <text x="170" y="148" text-anchor="middle" font-size="11" fill="#c7d2fe">PPTX/DOCX/JPG → PNG</text>
+
+  <!-- Input label -->
+  <rect x="130" y="55" width="80" height="20" rx="10" fill="#e2e8f0"/>
+  <text x="170" y="69" text-anchor="middle" font-size="10" fill="#475569">源文件</text>
+
+  <!-- Phase 2 -->
+  <rect x="330" y="80" width="240" height="90" rx="10" fill="url(#phase2)" filter="url(#shadow)"/>
+  <text x="450" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Phase 2</text>
+  <text x="450" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#ede9fe">OCR 提取 14 字段</text>
+  <text x="450" y="148" text-anchor="middle" font-size="11" fill="#ddd6fe">PaddleOCR + 跨行匹配 → Excel</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="290" y1="125" x2="320" y2="125" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowDown)"/>
+
+  <!-- Phase 3 -->
+  <rect x="610" y="80" width="240" height="90" rx="10" fill="url(#phase3)" filter="url(#shadow)"/>
+  <text x="730" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Phase 3</text>
+  <text x="730" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#fce7f3">地址分类</text>
+  <text x="730" y="148" text-anchor="middle" font-size="11" fill="#fbcfe8">80+ 别名表 + 分层匹配</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="570" y1="125" x2="600" y2="125" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowDown)"/>
+
+  <!-- Phase 4 -->
+  <rect x="330" y="220" width="240" height="90" rx="10" fill="url(#phase4)" filter="url(#shadow)"/>
+  <text x="450" y="250" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Phase 4</text>
+  <text x="450" y="268" text-anchor="middle" font-size="14" font-weight="600" fill="#ccfbf1">归档整理</text>
+  <text x="450" y="288" text-anchor="middle" font-size="11" fill="#99f6e4">街道/客户名 → 复制归档</text>
+
+  <!-- Arrow 1→4 (down) -->
+  <path d="M170,170 L170,200 Q170,215 185,215 L320,215 Q335,215 350,215 L350,220" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrowDown)"/>
+
+  <!-- Arrow 3→4 (down+left) -->
+  <path d="M730,170 L730,200 Q730,215 715,215 L580,215 Q565,215 570,215 L570,220" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrowDown)"/>
+
+  <!-- Phase 5 -->
+  <rect x="50" y="350" width="240" height="90" rx="10" fill="url(#phase5)" filter="url(#shadow)"/>
+  <text x="170" y="380" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Phase 5</text>
+  <text x="170" y="398" text-anchor="middle" font-size="14" font-weight="600" fill="#fef3c7">安全清理</text>
+  <text x="170" y="418" text-anchor="middle" font-size="11" fill="#fde68a">只删根级源文件，不碰子目录</text>
+
+  <!-- Arrow 4→5 (down-left) -->
+  <path d="M450,310 L450,330 Q450,345 400,345 L300,345 Q285,345 290,345 L290,350" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrowDown)"/>
+
+  <!-- AI Check box -->
+  <rect x="330" y="350" width="240" height="90" rx="10" fill="url(#aiCheck)" filter="url(#shadowDeep)"/>
+  <text x="450" y="377" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">🔍 AI 抽查验证</text>
+  <text x="450" y="397" text-anchor="middle" font-size="12" fill="#d1fae5">LLM 读图验证 5% 抽样</text>
+  <text x="450" y="415" text-anchor="middle" font-size="11" fill="#a7f3d0">确认姓名/地址/保单号正确</text>
+
+  <!-- Arrow 5→AI Check -->
+  <line x1="290" y1="395" x2="320" y2="395" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowDown)"/>
+
+  <!-- Metrics section -->
+  <rect x="50" y="480" width="800" height="210" rx="10" fill="#fff" stroke="#e2e8f0" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="450" y="508" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">运行指标</text>
+
+  <!-- Metric cards -->
+  <rect x="75" y="525" width="170" height="65" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="160" y="552" text-anchor="middle" font-size="22" font-weight="800" fill="#2563eb">300+</text>
+  <text x="160" y="573" text-anchor="middle" font-size="11" fill="#475569">客户记录处理</text>
+
+  <rect x="270" y="525" width="170" height="65" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="355" y="552" text-anchor="middle" font-size="22" font-weight="800" fill="#16a34a">99.3%</text>
+  <text x="355" y="573" text-anchor="middle" font-size="11" fill="#475569">字段提取准确率</text>
+
+  <rect x="465" y="525" width="170" height="65" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+  <text x="550" y="552" text-anchor="middle" font-size="22" font-weight="800" fill="#dc2626">173→0</text>
+  <text x="550" y="573" text-anchor="middle" font-size="11" fill="#475569">街道名错误修复</text>
+
+  <rect x="660" y="525" width="170" height="65" rx="8" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1"/>
+  <text x="745" y="552" text-anchor="middle" font-size="22" font-weight="800" fill="#7c3aed">80+</text>
+  <text x="745" y="573" text-anchor="middle" font-size="11" fill="#475569">别名表映射条目</text>
+
+  <!-- Key features row -->
+  <text x="450" y="618" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">关键技术点</text>
+
+  <text x="100" y="642" font-size="11" fill="#475569">🔧 det_limit_side_len=960 (防15%文字丢失)</text>
+  <text x="100" y="662" font-size="11" fill="#475569">🧠 子进程隔离 (解决PaddleOCR内存泄漏)</text>
+  <text x="500" y="642" font-size="11" fill="#475569">🛡️ 先复制再删除 (数据安全策略)</text>
+  <text x="500" y="662" font-size="11" fill="#475569">📊 每20条自动保存 (防长时间运行丢数据)</text>
+</svg>
